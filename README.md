@@ -1,4 +1,4 @@
-# Ripple: Recursive Parametric Improvement by Proposing, Learning and Judging without Supervision
+# <img src="assets/ripple_icon.png" height="36" alt="Ripple icon"> Ripple: Recursive Parametric Improvement by Proposing, Learning and Judging without Supervision
 
 **Code coming soon.**
 
