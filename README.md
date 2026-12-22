@@ -1,6 +1,6 @@
 # <img src="assets/ripple_icon.png" height="36" alt="Ripple icon"> Ripple: Recursive Parametric Improvement by Proposing, Learning and Judging without Supervision
 
-**Code coming soon.**
+**Paper:** [arXiv:2612.31742](https://arxiv.org/abs/2612.31742) · **Code coming soon.**
 
 Ripple studies how a language agent improves its own weights in a new environment without supervision: no labelled tasks, no given verifier and no stronger teacher.
 
@@ -36,4 +36,4 @@ Qwen3-4B in ALFWorld and 2Wiki. **(a)** Success of each solver on the tasks prop
 
 ## Status
 
-The code and the paper link will be added here soon.
+The paper is on [arXiv](https://arxiv.org/abs/2612.31742). The code will be added here soon.
